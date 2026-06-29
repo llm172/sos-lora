@@ -117,6 +117,19 @@ For the MetaMath Llama 2-7B setup, the maintained default is `K=4`, `rank_mode=t
 └── README.md             # This file
 ```
 
+## Citation
+
+If this repository is helpful for your research, please cite:
+
+```bibtex
+@inproceedings{chang2026sos,
+  title={SOS-LoRA: Static Orthogonal-Subspace Low-Rank Adaptation with Fixed Multi-Scale Scaling},
+  author={Chang, Yupeng and Wu, Yuan and Chang, Yi},
+  booktitle={Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)},
+  pages={3993--4005},
+  year={2026}
+}
+```
 
 
 ## License
